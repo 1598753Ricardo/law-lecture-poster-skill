@@ -1,0 +1,22 @@
+# 法律讲座海报 Skill
+
+本仓库提供可公开安装的 `law-lecture-poster` Skill。Skill 只包含固定制作规则、空白资料模板、匿名版式参考和院徽；每场讲座的嘉宾姓名、简介、照片、时间、地点、面向对象和报名二维码，应在制作该场海报时单独提供，不写入本仓库。
+
+## 让豆包工作从 GitHub 安装
+
+打开豆包的**工作模式**，选择**本地电脑**，新建一个任务，把下面整段发给豆包：
+
+> 请从公开 GitHub 仓库 `https://github.com/1598753Ricardo/law-lecture-poster-skill` 安装用户 Skill `law-lecture-poster`。请在当前这台电脑上执行，不要使用云电脑。
+>
+> 1. 从该仓库下载 `law-lecture-poster.zip`；检查 ZIP 内直接包含 `law-lecture-poster/SKILL.md`、`law-lecture-poster/assets/院徽.jpg` 和 `law-lecture-poster/references/`。
+> 2. 找到**当前豆包工作配置**实际使用的 `.user_skills` 目录；不要猜测其他电脑或其他配置的路径。如果有多个配置，先确定当前任务所属配置。
+> 3. 将 ZIP 解压出的**整个** `law-lecture-poster` 文件夹安装到该目录，使最终路径为 `.user_skills/law-lecture-poster/SKILL.md`。不要把 ZIP 本身放进技能目录，也不要多套一层目录。
+> 4. 如果已经有同名 Skill，先比较内容；不同内容不要直接覆盖，先告知我。安装完成后，报告实际安装路径和文件清单。
+> 5. 请说明还需要我新建豆包工作任务或重启应用来验证加载；仅看到文件存在，不等于已经加载。不要把任何往期或本场嘉宾资料写进 Skill 或上传到 GitHub。
+
+安装完成后，新建豆包工作任务，发送这句验证：
+
+> 请调用 `law-lecture-poster` Skill，只读取固定规范，不制作海报。告诉我：除大标题外最多几档字号、主要色板最多几色、院徽文件位于哪里，以及嘉宾资料应在什么时候提供。请说明你实际读取的 Skill 路径。
+
+若回答包含“四档字号、六种主要颜色、`assets/院徽.jpg`、每场制作时单独提供嘉宾资料”，并能指出本机实际 Skill 路径，即可开始按本场资料制作海报。豆包工作模式的安装位置与验证要求参见[火山引擎官方说明](https://docs.volcengine.com/docs/agent-toolkit/agent-auto-install-guide?lang=zh)。
+
