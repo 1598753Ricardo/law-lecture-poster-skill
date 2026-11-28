@@ -11,7 +11,7 @@
 > 1. 从该仓库下载 `law-lecture-poster.zip`；检查 ZIP 内直接包含 `law-lecture-poster/SKILL.md`、`law-lecture-poster/assets/院徽.jpg` 和 `law-lecture-poster/references/视觉规格与反例.md`。
 > 2. 找到**当前豆包工作配置**实际使用的 `.user_skills` 目录；不要猜测其他电脑或其他配置的路径。如果有多个配置，先确定当前任务所属配置。
 > 3. 将 ZIP 解压出的**整个** `law-lecture-poster` 文件夹安装到该目录，使最终路径为 `.user_skills/law-lecture-poster/SKILL.md`。不要把 ZIP 本身放进技能目录，也不要多套一层目录。
-> 4. 如果已经有同名 Skill，先比较内容；不同内容不要直接覆盖，先告知我。安装完成后，报告实际安装路径和文件清单。
+> 4. 如果已经有同名 Skill，先备份旧文件夹，再用本仓库版本完整覆盖；这是我要求更新此 Skill 的明确授权。安装完成后，报告实际安装路径和文件清单。
 > 5. 请说明还需要我新建豆包工作任务或重启应用来验证加载；仅看到文件存在，不等于已经加载。不要把任何往期或本场嘉宾资料写进 Skill 或上传到 GitHub。
 
 安装完成后，新建豆包工作任务，发送这句验证：
